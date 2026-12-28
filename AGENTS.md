@@ -103,3 +103,7 @@ biztalk_antigravity/
 ### 3-6. 소통 및 도구 활용
 - 모든 설명, 커밋/코드 리뷰 안내, 질문은 **한국어**로 간결하고 명확하게 작성한다.
 - 필요 시 `.agents/mcp_config.json`에 등록된 MCP(`context7` 문서 조회, `playwright` 브라우저 테스트, `github` 저장소 연동)를 활용한다.
+
+## plan 수립한 결과를 plans/ 폴더에 md 형식으로 저장하세요.
+* 단계별 구현을 요청하면 먼저 단계별 plan markdown 형식을 @plans/ 폴더에 작성하세요
+* plan을 먼저 작성하고 반드시 확인을 받으세요.
