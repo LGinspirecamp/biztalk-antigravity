@@ -37,14 +37,32 @@ biztalk_antigravity/
 │       └── karpathy-guidelines/SKILL.md# LLM 코딩 실수 방지 가이드라인
 ├── .venv/                              # Python 3.12 가상환경 (의존성 설치 완료)
 ├── backend/
-│   ├── models/                         # (예정) Pydantic 스키마
-│   ├── prompts/                        # (예정) 프롬프트 템플릿
-│   ├── routers/                        # (예정) API 라우터
-│   ├── services/                       # (예정) LLM 서비스
+│   ├── main.py                         # FastAPI 앱, CORS, /health, 정적 페이지 서빙
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── schemas.py                  # Pydantic 요청/응답 스키마
+│   ├── prompts/
+│   │   ├── __init__.py
+│   │   └── templates.py                # 수신 대상별 시스템 프롬프트
+│   ├── routers/
+│   │   ├── __init__.py
+│   │   └── convert.py                  # POST /api/convert 라우터
+│   ├── services/
+│   │   ├── __init__.py
+│   │   └── tone_converter.py           # LangChain + Upstage Solar-Pro4 연동
 │   └── requirements.txt                # 의존성 패키지 목록
 ├── frontend/
-│   ├── css/                            # (예정) 스타일시트
-│   └── js/                             # (예정) JavaScript
+│   ├── index.html                      # 메인 UI
+│   ├── css/
+│   │   └── style.css                   # 스타일시트
+│   └── js/
+│       └── app.js                      # API 호출 및 DOM 제어
+├── plans/
+│   ├── step2_backend.md                # STEP 2 백엔드 구현 계획서
+│   └── step3_frontend.md               # STEP 3 프론트엔드 구현 계획서
+├── test_results/
+│   ├── frontend/                       # 프론트엔드 검증 캡처
+│   └── swagger/                        # Swagger UI API 테스트 보고서 및 캡처
 ├── .env                                # 환경 변수 (Git 추적 제외)
 ├── .gitignore                          # Git 제외 목록 (.env, .venv/ 등 포함)
 ├── AGENTS.md                           # 프로젝트 개요 및 Antigravity 작업 규칙
