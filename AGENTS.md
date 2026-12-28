@@ -35,8 +35,19 @@ biztalk_antigravity/
 │   └── skills/
 │       ├── frontend-design/SKILL.md    # UI/UX 디자인 가이드라인
 │       └── karpathy-guidelines/SKILL.md# LLM 코딩 실수 방지 가이드라인
+├── .venv/                              # Python 3.12 가상환경 (의존성 설치 완료)
+├── backend/
+│   ├── models/                         # (예정) Pydantic 스키마
+│   ├── prompts/                        # (예정) 프롬프트 템플릿
+│   ├── routers/                        # (예정) API 라우터
+│   ├── services/                       # (예정) LLM 서비스
+│   └── requirements.txt                # 의존성 패키지 목록
+├── frontend/
+│   ├── css/                            # (예정) 스타일시트
+│   └── js/                             # (예정) JavaScript
 ├── .env                                # 환경 변수 (Git 추적 제외)
-├── .gitignore                          # Git 제외 목록 (.env 포함)
+├── .gitignore                          # Git 제외 목록 (.env, .venv/ 등 포함)
+├── AGENTS.md                           # 프로젝트 개요 및 Antigravity 작업 규칙
 ├── 개요서_업무말투변환기.md             # 서비스 개요 및 실습 흐름
 ├── PRD_업무말투변환기.md                # 상세 요구사항, API 명세, 구현 순서
 └── 03_cu.jpg                           # 참고 이미지
